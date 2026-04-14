@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Phishing Detector</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Phishing URL Detector</h1>
+
+    <input type="text" id="url" placeholder="Enter URL (https://example.com)">
+    <button onclick="checkURL()">Analyze</button>
+
+    <h2 id="verdict"></h2>
+    <p id="score"></p>
+
+    <ul id="reasons"></ul>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
